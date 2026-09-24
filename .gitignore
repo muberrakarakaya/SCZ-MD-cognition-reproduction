@@ -1,0 +1,26 @@
+# Büyük veri dosyaları
+data/raw/
+data/ref/
+data/processed/
+results/
+external/ldsc/
+
+# GWAS / compressed dosyalar
+*.gz
+*.bgz
+*.bz2
+*.tar
+*.zip
+
+# R / Python
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Log ve geçici
+*.log
+*.tmp
+.DS_Store
