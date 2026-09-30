@@ -1,0 +1,18 @@
+name: scz-md-cog
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - numpy=1.26
+  - pandas
+  - scipy
+  - bitarray
+  - r-base=4.3
+  - r-data.table
+  - r-coloc
+  - r-susier
+  - r-ggplot2
+  - plink=1.90b6
+  - wget
+  - curl
