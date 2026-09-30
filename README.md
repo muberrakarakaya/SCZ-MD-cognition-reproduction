@@ -79,6 +79,26 @@ Run the pipeline step by step:
 
 Match rate: 13/15 directionally consistent.
 
+## Interpreting coloc PP values
+
+Coloc.abf tests 5 hypotheses at each locus:
+
+| Hyp | Meaning | Interpretation |
+|-----|---------|----------------|
+| PP.H0 | No association in either trait | Empty region |
+| PP.H1 | Association in trait 1 only | Trait-specific |
+| PP.H2 | Association in trait 2 only | Trait-specific |
+| PP.H3 | Both traits associated, different causal SNPs | Coincidental overlap |
+| PP.H4 | Both traits associated, same causal SNP | **Shared signal** |
+
+Only **PP.H4** indicates colocalization (shared causal variant).
+PP.H3 means the signals overlap by LD but are not shared.
+
+Evidence levels:
+- PP.H4 > 0.8 → strong colocalization
+- PP.H4 0.6-0.8 → supportive
+- PP.H4 < 0.6 → no evidence
+
 ## Colocalization results
 
 Coloc.abf on 8 trait pairs using 500 kb windows around each trait's
