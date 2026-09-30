@@ -46,6 +46,20 @@ Run the pipeline step by step:
     bash scripts/04_clump_all.sh
     bash scripts/07_batch_coloc.sh
 
+## Figures
+
+### Genetic correlation heatmap
+
+![Genetic correlation heatmap](figures/fig1_rg_heatmap.png)
+
+### SNP-based heritability: reproduction vs paper
+
+![Heritability comparison](figures/fig2_h2_comparison.png)
+
+### Colocalization PP.H4 distribution
+
+![Coloc PP.H4 distribution](figures/fig3_coloc_ppH4.png)
+
 ## Heritability results (h2SNP)
 
 | Trait | This reproduction | Paper |
