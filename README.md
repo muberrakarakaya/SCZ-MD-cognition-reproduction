@@ -60,6 +60,29 @@ Run the pipeline step by step:
 
 ![Coloc PP.H4 distribution](figures/fig3_coloc_ppH4.png)
 
+### Chr17 colocalization locus (SCZ x reaction time)
+
+![Chr17 locus](figures/fig4_chr17_locus.png)
+
+The paper's #1 finding: SCZ and reaction time share the same causal
+signal on Chr17 (~1.3 Mb), PP.H4 = 0.977.
+
+### Cross-trait sample overlap
+
+![Sample overlap](figures/fig5_overlap.png)
+
+Cells with * indicate gcov_int > 0.05, warning of sample overlap.
+Notably VNR × EA = 0.346 and Memory × VNR = 0.200 (both from UK
+Biobank).
+
+### Reproduction accuracy
+
+![Scatter](figures/fig6_scatter.png)
+
+Pearson correlation with paper:
+- h2SNP: r = 0.83
+- genetic correlation rg: r = 0.86
+
 ## Heritability results (h2SNP)
 
 | Trait | This reproduction | Paper |
