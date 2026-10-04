@@ -26,3 +26,8 @@ __pycache__/
 .DS_Store
 scripts_archive/
 external/
+
+# FUMA input/output (too many files)
+results/fuma/fuma_input_*.txt
+results/fuma/genes_*.txt
+results/fuma/*.log
