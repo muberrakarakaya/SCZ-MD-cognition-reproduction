@@ -185,6 +185,81 @@ Absolute values differ from the paper because:
    correlations.
 4. Different EA data version (Loh 2018 vs paper's internal).
 
+## Gene mapping and ORA
+
+Terminal-based alternative to FUMA + WebGestalt.
+
+### Method
+
+1. Extract SNPs from 22 colocalized regions (PP.H4 > 0.8)
+2. Positional gene mapping using refGene hg19 (+/- 10 kb)
+3. ORA using gprofiler2 (GO-BP, KEGG, Reactome) and clusterProfiler
+
+### Paper's findings reproduced
+
+**1. DLX1/DLX2 for MD**
+
+The paper reports DLX1 and DLX2 as core genes controlling GABAergic
+interneuron differentiation. We found them at Chr2:172.9 Mb:
+
+| Gene | Position (hg19) | Function |
+|------|-----------------|----------|
+| DLX1 | 172,950,234-172,954,401 | GABAergic interneuron development |
+| DLX2 | 172,964,165-172,967,628 | GABAergic interneuron development |
+| DLX2-DT | 172,967,733-172,974,710 | DLX2 divergent transcript |
+
+**2. Transport pathways for SCZ**
+
+The paper reports SCZ genes enriched in "negative regulation of
+transport". We found 56 significant terms. Top terms:
+
+| Term | P-value |
+|------|---------|
+| early endosome to late endosome transport | 0.0072 |
+| intralumenal vesicle formation | 0.0072 |
+| vesicle-mediated transport between endosomal compartments | 0.0083 |
+| membrane organization | 0.0093 |
+
+### ORA summary
+
+| Trait pair | Genes | Sig. terms | Top term |
+|------------|-------|------------|----------|
+| SCZ x Reaction time | 36 | 56 | early endosome to late endosome transport |
+| MD x Educational attainment | 87 | 6 | Thiamine metabolism |
+| SCZ x Educational attainment | 7 | 42 | somatic diversification of T cell receptor genes |
+| MD x Verbal numerical | 5 | 20 | regulation of retina development |
+| SCZ x Verbal numerical | 11 | 13 | transcription-coupled nucleotide-excision repair |
+| SCZ x Memory | 36 | 1 | Glycosphingolipid biosynthesis |
+| MD x Reaction time (DLX region) | 10 | DLX1, DLX2, DLX2-DT | GABAergic interneuron development |
+
+### Scripts
+
+- `scripts/16_prep_fuma_input.py` — extract SNPs from coloc regions
+- `scripts/16b_gene_mapping_positional.R` — positional mapping
+- `scripts/17b_run_ora.R` — ORA (gprofiler2 + clusterProfiler)
+- `scripts/18_exploratory_association.R` — template for clinical data
+
+See `docs/gene_mapping_results.md` for full details.
+
+### Gene mapping and ORA figures
+
+**Genes mapped per trait pair:**
+
+![Gene count](figures/fig8_gene_count.png)
+
+**DLX1/DLX2 locus (Chr2:172.4-173.4 Mb):**
+
+![DLX locus](figures/fig9_DLX_locus.png)
+
+**SCZ x Reaction time top enriched pathways:**
+
+![SCZ x RT ORA](figures/fig10_scz_rt_ora.png)
+
+**Top enriched terms across trait pairs:**
+
+![Pathway heatmap](figures/fig11_pathway_heatmap.png)
+
+
 ## Limitations
 
 - Public summary statistics only; clinical cohort (SCZ n=220, MD n=105)
