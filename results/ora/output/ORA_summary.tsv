@@ -1,0 +1,7 @@
+trait_pair	tool	n_terms	top_term
+md_educational_attainment	gprofiler2	6	Thiamine metabolism
+md_verbal_numerical	gprofiler2	20	regulation of retina development in camera-type eye
+scz_educational_attainment	gprofiler2	42	somatic diversification of T cell receptor genes
+scz_memory	gprofiler2	1	Glycosphingolipid biosynthesis - globo and isoglobo series
+scz_reaction_time	gprofiler2	56	early endosome to late endosome transport
+scz_verbal_numerical	gprofiler2	13	regulation of transcription-coupled nucleotide-excision repair
